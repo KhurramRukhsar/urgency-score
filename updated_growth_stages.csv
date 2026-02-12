@@ -1,0 +1,30 @@
+Stage Name,Level,Criticality Mapping,V_Growth_Score,Reasoning
+Pre Sowing,0,VERY LOW,0,No crop in field
+Land Prepration,1,VERY LOW,1,Preparatory stage
+Seed Selection,0,VERY LOW,1,Seed-level issue
+Sowing,1,MEDIUM,4,Establishment begins
+Seed Bed Preparation,0,MEDIUM,3,Foundation stage
+Nursery Raising,1,MEDIUM,4,Young plants vulnerable
+Transplantation,2,HIGH,6,Critical establishment phase
+Germination,2,MEDIUM,5,Early risk recoverable
+Transplanting,3,HIGH,8,Early plant establishment fragile
+Vegetative,4,MEDIUM,5,Plant growing manageable
+Irrigation,0,MEDIUM,3,Water management
+Fertilization,1,MEDIUM,4,Nutrient management
+Hoeing,2,MEDIUM,4,Mechanical operation
+Weedicide Application,3,MEDIUM,4,Weed control
+Pesticide Application,4,HIGH,6,Direct disease control
+Flowering,5,CRITICAL,10,Direct impact on pollination
+Irrigation,0,HIGH,7,Critical water needs
+Fertilization,1,HIGH,8,Critical nutrient needs
+Pesticide Application,2,CRITICAL,9,Protecting reproductive structures
+Fruiting,6,CRITICAL,10,Direct impact on fruit development
+Irrigation,0,HIGH,7,Critical for fruit development
+Fertilization,1,HIGH,8,Critical for fruit quality
+Pesticide Application,2,CRITICAL,9,Protecting developing fruits
+Maturity,7,LOW,3,Nearing harvest
+Current Yield,1,LOW,2,Yield measurement
+Previous Yield,0,LOW,1,Historical reference
+Current Market Rate,2,LOW,2,Economic factor
+Harvesting,8,VERY LOW,1,Minimal impact
+Post Harvest,9,VERY LOW,0,After harvest

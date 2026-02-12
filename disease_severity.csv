@@ -1,0 +1,169 @@
+Disease Name,Severity Score (VDisease_Type​),Tier
+Yellow Mosaic Virus,10,High Threat
+Tomato spotted wilt virus,10,High Threat
+Groundnut bud necrosis virus,10,High Threat
+Bunchy Top of banana,10,High Threat
+Vein-Clearing/Yellow Vein Mosaic,10,High Threat
+Pigeon pea sterility Mosaic,9,High Threat
+Rice Yellow Mottle virus,9,High Threat
+Maize chlorotic Mottle virus,9,High Threat
+Tobacco streak virus,9,High Threat
+Curly-top virus,9,High Threat
+Maize leaf steak virus,9,High Threat
+Leaf curl virus,9,High Threat
+Banana bract virus,9,High Threat
+Wilt,9,High Threat
+Bacterial Wilt,9,High Threat
+Vascular Wilt,9,High Threat
+Fusarium wilt,9,High Threat
+Panama wilt,9,High Threat
+Verticillium wilt,9,High Threat
+Sudden wilt,9,High Threat
+Late Blight,9,High Threat
+Blast of rice,9,High Threat
+Fire blight,9,High Threat
+Stem rust,9,High Threat
+Wheat leaf rust,9,High Threat
+Rust,9,High Threat
+Rust of cotton,9,High Threat
+Sugarcane common rust,9,High Threat
+Orange rust of sugarcane,9,High Threat
+Common rust,9,High Threat
+Peanut rust,9,High Threat
+White Rust,9,High Threat
+Southern Rust,9,High Threat
+Yellow stripe rust,9,High Threat
+Leaf scald of rice,9,High Threat
+Bacterial Blights,8,High Threat
+Bacterial blight,8,High Threat
+Bacteria blight of Rice,8,High Threat
+Bacterial Leaf Blight of Sugarcane,8,High Threat
+Black Rot,8,High Threat
+Black rot,8,High Threat
+Red rot,8,High Threat
+Gummy Stem Blight,8,High Threat
+Early Blight,8,High Threat
+Grey Blight,8,High Threat
+Stunt of maize,8,High Threat
+Root rot,8,High Threat
+Dry root Rot,8,High Threat
+Foot Rot,8,High Threat
+Foot and collar rot,8,High Threat
+Collar rot,8,High Threat
+Basal Rot,8,High Threat
+Black leg,8,High Threat
+Clubroot,8,High Threat
+Rhizoctonia bean blight,8,High Threat
+Ashy stem blight,8,High Threat
+Rice sheath blight,7,Medium Threat
+Banded leaf and sheath blight,7,Medium Threat
+Northern leaf blight,7,Medium Threat
+Sheath rot,7,Medium Threat
+Northern leaf spot,7,Medium Threat
+Septoria Leaf Spot,7,Medium Threat
+Leaf spot,7,Medium Threat
+Leaf Spot or Blight,7,Medium Threat
+Cercospora Leaf Spots,7,Medium Threat
+Cercospora Leaf Spot,7,Medium Threat
+Cercospora leaf spot,7,Medium Threat
+Brown Spot,7,Medium Threat
+Alternaria leaf spot,7,Medium Threat
+Phaeospharia leaf spot,7,Medium Threat
+Frog Eye Leaf Spot,7,Medium Threat
+Grey leaf spot,7,Medium Threat
+Myrothecium leaf spot,7,Medium Threat
+Holcus leaf spot,7,Medium Threat
+Bacterial Spot of Plum,6,Medium Threat
+Bacterial Leaf Spot,6,Medium Threat
+Angular leaf spot,6,Medium Threat
+Bacterial Panicle Blight,6,Medium Threat
+Bacterial Canker,6,Medium Threat
+Canker,6,Medium Threat
+Canker,6,Medium Threat
+Citrus scab,6,Medium Threat
+Scab,6,Medium Threat
+Squash scab,6,Medium Threat
+Common scab/ corkey scab,6,Medium Threat
+Gummosis Scab/Verucosis,6,Medium Threat
+Powdery Midew,6,Medium Threat
+Powdery mildew,6,Medium Threat
+Powdery Mildew,6,Medium Threat
+Downy Mildew,6,Medium Threat
+Downy mildew,6,Medium Threat
+Leaf Blight,6,Medium Threat
+Leaf Blight,6,Medium Threat
+Alternaria Blight,6,Medium Threat
+Alternaria Blight,6,Medium Threat
+Anthracnose,6,Medium Threat
+Anthracnose of cotton,6,Medium Threat
+Bitter rot,6,Medium Threat
+Cotton Boll Rot,6,Medium Threat
+Fruit rots,6,Medium Threat
+Fruit Rot and Die Back,6,Medium Threat
+Alternaria Fruit Spot,6,Medium Threat
+Cercospora fruit Spot,6,Medium Threat
+Mosaic,6,Medium Threat
+Cucumber green mottle virus,6,Medium Threat
+Cowpea Mosaic,6,Medium Threat
+Infection chlorosis mossaic,6,Medium Threat
+Sugarcane chlorotic mottle virus,6,Medium Threat
+Die-back,6,Medium Threat
+Gibberala stalk rot of maize,5,Medium Threat
+Black mould,5,Medium Threat
+Smut,5,Medium Threat
+Head smut,5,Medium Threat
+Smut of sugarcane,5,Medium Threat
+Kernel bunt,5,Medium Threat
+False smut,5,Medium Threat
+Kernel smut,5,Medium Threat
+Loose smut of wheat,5,Medium Threat
+Whip smut,5,Medium Threat
+Stem rot,5,Medium Threat
+Stem rot,5,Medium Threat
+Stalk rot,5,Medium Threat
+Charcoal stalk rot,5,Medium Threat
+Fusarium head blight,5,Medium Threat
+Fusarium ear rot,5,Medium Threat
+Bacterial soft rot,4,Medium Threat
+Bacterial Soft rot,4,Medium Threat
+Erwinia rot,4,Medium Threat
+Soft rot,4,Medium Threat
+Rhizopus Soft Rot,4,Medium Threat
+Watery Soft Rot,4,Medium Threat
+Sugarcane Yellow leaf virus,4,Medium Threat
+Sugarcane ratoon stunting disease,4,Medium Threat
+Sugarcane chlorotic mottle virus,4,Medium Threat
+Pokkah boeng,4,Medium Threat
+Leaf curl,4,Medium Threat
+Leaf Crinkle,4,Medium Threat
+Pests,4,Medium Threat
+Weeds,4,Medium Threat
+Bacterial stalk rot of maize,4,Medium Threat
+Phyllosticta leaf spot,4,Medium Threat
+Damping off,3,Low Threat
+Damping Off,3,Low Threat
+Damping off of seedling,3,Low Threat
+Damping off of seedlings,3,Low Threat
+Pythium root rot,3,Low Threat
+Charcoal Rot,3,Low Threat
+Goss wilt,3,Low Threat
+Wet weather blight,3,Low Threat
+Red stripe,3,Low Threat
+Algal leaf spot,3,Low Threat
+Late wilt of maize,3,Low Threat
+Penecillium ear rot,3,Low Threat
+Sclerotinia Rot,3,Low Threat
+Wilt,3,Low Threat
+Wilt,3,Low Threat
+Brown Rot,2,Low Threat
+Post-harvest tuber rots,2,Low Threat
+Stem necrosis,2,Low Threat
+Black scurf,2,Low Threat
+Scurf,2,Low Threat
+Bakaini,2,Low Threat
+Greening,2,Low Threat
+Narrow brown leaf spot,2,Low Threat
+Brown spot of maize,2,Low Threat
+Botrytis blight,1,Low Threat
+Fruit mold,1,Low Threat
+Sooty mould,1,Low Threat

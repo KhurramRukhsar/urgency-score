@@ -1,0 +1,281 @@
+crop,disease,growth_stage,severity,reason
+Wheat,Wheat leaf rust,Pre Sowing,1,Seed-borne infection risk
+Wheat,Wheat leaf rust,Germination,3,Young plants vulnerable
+Wheat,Wheat leaf rust,Transplanting,5,Transplant stress increases susceptibility
+Wheat,Wheat leaf rust,Vegetative,7,Active growth phase - high spread
+Wheat,Wheat leaf rust,Flowering,9,Critical yield formation period
+Wheat,Wheat leaf rust,Fruiting,8,Direct grain quality impact
+Wheat,Wheat leaf rust,Maturity,4,Yield mostly set
+Wheat,Wheat leaf rust,Harvesting,2,Minimal field impact
+Wheat,Stem rust,Pre Sowing,1,Seed treatment possible
+Wheat,Stem rust,Germination,4,Destructive to young stems
+Wheat,Stem rust,Transplanting,6,Stress weakens resistance
+Wheat,Stem rust,Vegetative,8,Stem damage reduces support
+Wheat,Stem rust,Flowering,10,Catastrophic yield loss
+Wheat,Stem rust,Fruiting,9,Complete crop failure risk
+Wheat,Stem rust,Maturity,5,Reduced grain filling
+Wheat,Stem rust,Harvesting,3,Quality deterioration
+Wheat,Yellow stripe rust,Pre Sowing,2,Overwintering spores
+Wheat,Yellow stripe rust,Germination,4,Rapid early spread
+Wheat,Yellow stripe rust,Transplanting,5,Moderate impact
+Wheat,Yellow stripe rust,Vegetative,7,Leaf area reduction
+Wheat,Yellow stripe rust,Flowering,9,Photosynthesis disruption
+Wheat,Yellow stripe rust,Fruiting,8,Yield reduction
+Wheat,Yellow stripe rust,Maturity,4,Limited damage
+Wheat,Yellow stripe rust,Harvesting,2,Post-harvest only
+Wheat,Powdery mildew,Pre Sowing,0,Not soil-borne
+Wheat,Powdery mildew,Germination,2,Low humidity needed
+Wheat,Powdery mildew,Transplanting,3,Mild conditions
+Wheat,Powdery mildew,Vegetative,5,Moderate spread
+Wheat,Powdery mildew,Flowering,7,Affects grain set
+Wheat,Powdery mildew,Fruiting,6,Quality impact
+Wheat,Powdery mildew,Maturity,3,Reduced severity
+Wheat,Powdery mildew,Harvesting,1,No field impact
+Wheat,Fusarium head blight,Pre Sowing,3,Seed contamination
+Wheat,Fusarium head blight,Germination,1,Not active
+Wheat,Fusarium head blight,Transplanting,2,Low risk
+Wheat,Fusarium head blight,Vegetative,1,Not applicable
+Wheat,Fusarium head blight,Flowering,8,Infection begins
+Wheat,Fusarium head blight,Fruiting,9,Toxin production
+Wheat,Fusarium head blight,Maturity,7,Grain contamination
+Wheat,Fusarium head blight,Harvesting,5,Storage risk
+Wheat,Loose smut of wheat,Pre Sowing,6,Seed-borne infection
+Wheat,Loose smut of wheat,Germination,8,Systemic infection
+Wheat,Loose smut of wheat,Transplanting,7,Established infection
+Wheat,Loose smut of wheat,Vegetative,6,Internal growth
+Wheat,Loose smut of wheat,Flowering,10,Complete head destruction
+Wheat,Loose smut of wheat,Fruiting,10,Total yield loss
+Wheat,Loose smut of wheat,Maturity,9,Visible symptoms
+Wheat,Loose smut of wheat,Harvesting,5,Only affects next crop
+Wheat,Leaf Blight,Pre Sowing,1,Low risk
+Wheat,Leaf Blight,Germination,3,Seedling blight
+Wheat,Leaf Blight,Transplanting,5,Stress period
+Wheat,Leaf Blight,Vegetative,7,Defoliation risk
+Wheat,Leaf Blight,Flowering,8,Photosynthesis loss
+Wheat,Leaf Blight,Fruiting,7,Yield impact
+Wheat,Leaf Blight,Maturity,4,Reduced severity
+Wheat,Leaf Blight,Harvesting,2,Minimal impact
+Wheat,Septoria Leaf Spot,Pre Sowing,2,Residue carryover
+Wheat,Septoria Leaf Spot,Germination,4,Splash dispersal
+Wheat,Septoria Leaf Spot,Transplanting,6,Favorable conditions
+Wheat,Septoria Leaf Spot,Vegetative,8,Severe defoliation
+Wheat,Septoria Leaf Spot,Flowering,9,Grain size reduction
+Wheat,Septoria Leaf Spot,Fruiting,8,Yield loss
+Wheat,Septoria Leaf Spot,Maturity,5,Slows spread
+Wheat,Septoria Leaf Spot,Harvesting,3,Quality only
+Wheat,Tan spot,Pre Sowing,3,Residue-borne
+Wheat,Tan spot,Germination,5,Early infection
+Wheat,Tan spot,Transplanting,6,Moderate severity
+Wheat,Tan spot,Vegetative,8,Defoliation
+Wheat,Tan spot,Flowering,7,Yield effect
+Wheat,Tan spot,Fruiting,6,Quality impact
+Wheat,Tan spot,Maturity,4,Reduced activity
+Wheat,Tan spot,Harvesting,2,Field cleanup needed
+Cotton,Rust of cotton,Pre Sowing,1,Low risk
+Cotton,Rust of cotton,Germination,3,Seedling susceptibility
+Cotton,Rust of cotton,Transplanting,5,Stress increases risk
+Cotton,Rust of cotton,Vegetative,7,Leaf damage
+Cotton,Rust of cotton,Flowering,8,Boll setting affected
+Cotton,Rust of cotton,Fruiting,9,Boll development
+Cotton,Rust of cotton,Maturity,6,Lint quality
+Cotton,Rust of cotton,Harvesting,4,Picking difficulty
+Cotton,Anthracnose of cotton,Pre Sowing,4,Seed infection
+Cotton,Anthracnose of cotton,Germination,6,Damping-off
+Cotton,Anthracnose of cotton,Transplanting,7,Stem lesions
+Cotton,Anthracnose of cotton,Vegetative,8,Defoliation
+Cotton,Anthracnose of cotton,Flowering,9,Boll infection
+Cotton,Anthracnose of cotton,Fruiting,10,Boll rot
+Cotton,Anthracnose of cotton,Maturity,8,Lint staining
+Cotton,Anthracnose of cotton,Harvesting,5,Reduced quality
+Cotton,Cotton Boll Rot,Pre Sowing,0,Not applicable
+Cotton,Cotton Boll Rot,Germination,0,Not applicable
+Cotton,Cotton Boll Rot,Transplanting,0,Not applicable
+Cotton,Cotton Boll Rot,Vegetative,0,Not applicable
+Cotton,Cotton Boll Rot,Flowering,5,Initial infection
+Cotton,Cotton Boll Rot,Fruiting,9,Severe boll damage
+Cotton,Cotton Boll Rot,Maturity,8,Yield loss
+Cotton,Cotton Boll Rot,Harvesting,6,Harvest contamination
+Cotton,Bacterial blight,Pre Sowing,3,Seed-borne
+Cotton,Bacterial blight,Germination,5,Angular leaf spot
+Cotton,Bacterial blight,Transplanting,6,Spread risk
+Cotton,Bacterial blight,Vegetative,8,Defoliation
+Cotton,Bacterial blight,Flowering,7,Reduced flowering
+Cotton,Bacterial blight,Fruiting,8,Boll infection
+Cotton,Bacterial blight,Maturity,5,Reduced spread
+Cotton,Bacterial blight,Harvesting,3,Quality impact
+Cotton,Verticillium wilt,Pre Sowing,4,Soil-borne
+Cotton,Verticillium wilt,Germination,6,Seedling wilt
+Cotton,Verticillium wilt,Transplanting,8,Stress induced
+Cotton,Verticillium wilt,Vegetative,9,Plant death
+Cotton,Verticillium wilt,Flowering,10,Complete failure
+Cotton,Verticillium wilt,Fruiting,10,No boll formation
+Cotton,Verticillium wilt,Maturity,7,Stunted plants
+Cotton,Verticillium wilt,Harvesting,5,Partial yield
+Cotton,Fusarium wilt,Pre Sowing,5,Soil pathogen
+Cotton,Fusarium wilt,Germination,7,Seedling death
+Cotton,Fusarium wilt,Transplanting,8,Transplant shock
+Cotton,Fusarium wilt,Vegetative,9,Vascular blockage
+Cotton,Fusarium wilt,Flowering,10,Plant collapse
+Cotton,Fusarium wilt,Fruiting,10,No production
+Cotton,Fusarium wilt,Maturity,6,Survivors only
+Cotton,Fusarium wilt,Harvesting,4,Field cleanup
+Potato,Late Blight,Pre Sowing,2,Seed tuber infection
+Potato,Late Blight,Germination,5,Emerging shoots
+Potato,Late Blight,Transplanting,7,Rapid spread conditions
+Potato,Late Blight,Vegetative,9,Complete defoliation
+Potato,Late Blight,Flowering,10,Tuber infection begins
+Potato,Late Blight,Fruiting,10,Tuber rot development
+Potato,Late Blight,Maturity,8,Storage rot risk
+Potato,Late Blight,Harvesting,6,Harvest contamination
+Potato,Early Blight,Pre Sowing,3,Seed-borne
+Potato,Early Blight,Germination,4,Leaf spots appear
+Potato,Early Blight,Transplanting,6,Moderate spread
+Potato,Early Blight,Vegetative,8,Defoliation
+Potato,Early Blight,Flowering,7,Yield impact
+Potato,Early Blight,Fruiting,6,Tuber quality
+Potato,Early Blight,Maturity,5,Reduced severity
+Potato,Early Blight,Harvesting,3,Minimal field impact
+Potato,Black scurf,Pre Sowing,7,Seed tuber infection
+Potato,Black scurf,Germination,6,Stem cankers
+Potato,Black scurf,Transplanting,5,Soil contact
+Potato,Black scurf,Vegetative,4,Minimal impact
+Potato,Black scurf,Flowering,3,No effect
+Potato,Black scurf,Fruiting,5,Tuber infection
+Potato,Black scurf,Maturity,6,Tuber quality
+Potato,Black scurf,Harvesting,7,Storage issues
+Potato,Bacterial wilt,Pre Sowing,5,Seed-borne
+Potato,Bacterial wilt,Germination,7,Seedling wilt
+Potato,Bacterial wilt,Transplanting,8,Rapid spread
+Potato,Bacterial wilt,Vegetative,9,Plant death
+Potato,Bacterial wilt,Flowering,10,Complete loss
+Potato,Bacterial wilt,Fruiting,10,Tuber rot
+Potato,Bacterial wilt,Maturity,8,Soil contamination
+Potato,Bacterial wilt,Harvesting,6,Harvest loss
+Potato,Powdery scab,Pre Sowing,6,Seed tuber infection
+Potato,Powdery scab,Germination,5,Root galls
+Potato,Powdery scab,Transplanting,4,Soil spread
+Potato,Powdery scab,Vegetative,3,Minimal impact
+Potato,Powdery scab,Flowering,2,No effect
+Potato,Powdery scab,Fruiting,4,Tuber infection
+Potato,Powdery scab,Maturity,5,Quality reduction
+Potato,Powdery scab,Harvesting,6,Market value loss
+Sugarcane,Red rot,Pre Sowing,4,Seed setts infection
+Sugarcane,Red rot,Germination,6,Shoot rot
+Sugarcane,Red rot,Transplanting,7,Internal infection
+Sugarcane,Red rot,Vegetative,8,Stem deterioration
+Sugarcane,Red rot,Flowering,9,Yield reduction
+Sugarcane,Red rot,Fruiting,10,Juice quality loss
+Sugarcane,Red rot,Maturity,9,Sugar content drop
+Sugarcane,Red rot,Harvesting,7,Processing issues
+Sugarcane,Smut of sugarcane,Pre Sowing,5,Seed-borne
+Sugarcane,Smut of sugarcane,Germination,7,Systemic infection
+Sugarcane,Smut of sugarcane,Transplanting,8,Visible symptoms
+Sugarcane,Smut of sugarcane,Vegetative,9,Stunted growth
+Sugarcane,Smut of sugarcane,Flowering,10,Whip formation
+Sugarcane,Smut of sugarcane,Fruiting,10,No cane formation
+Sugarcane,Smut of sugarcane,Maturity,8,Poor juice
+Sugarcane,Smut of sugarcane,Harvesting,6,Reduced yield
+Sugarcane,Sugarcane common rust,Pre Sowing,1,Low risk
+Sugarcane,Sugarcane common rust,Germination,3,Leaf infection
+Sugarcane,Sugarcane common rust,Transplanting,5,Moderate spread
+Sugarcane,Sugarcane common rust,Vegetative,7,Defoliation
+Sugarcane,Sugarcane common rust,Flowering,6,Minimal effect
+Sugarcane,Sugarcane common rust,Fruiting,5,Quality impact
+Sugarcane,Sugarcane common rust,Maturity,4,Reduced severity
+Sugarcane,Sugarcane common rust,Harvesting,2,Field only
+Sugarcane,Orange rust of sugarcane,Pre Sowing,2,Spore carryover
+Sugarcane,Orange rust of sugarcane,Germination,4,Early infection
+Sugarcane,Orange rust of sugarcane,Transplanting,6,Rapid spread
+Sugarcane,Orange rust of sugarcane,Vegetative,8,Severe defoliation
+Sugarcane,Orange rust of sugarcane,Flowering,7,Yield effect
+Sugarcane,Orange rust of sugarcane,Fruiting,6,Quality impact
+Sugarcane,Orange rust of sugarcane,Maturity,5,Slows down
+Sugarcane,Orange rust of sugarcane,Harvesting,3,Minimal
+Sugarcane,Pokkah boeng,Pre Sowing,1,Not seed-borne
+Sugarcane,Pokkah boeng,Germination,3,Leaf distortion
+Sugarcane,Pokkah boeng,Transplanting,5,Moderate impact
+Sugarcane,Pokkah boeng,Vegetative,7,Top rot
+Sugarcane,Pokkah boeng,Flowering,6,Reduced growth
+Sugarcane,Pokkah boeng,Fruiting,5,Yield reduction
+Sugarcane,Pokkah boeng,Maturity,4,Less severe
+Sugarcane,Pokkah boeng,Harvesting,2,Field issue only
+Rice,Blast of rice,Pre Sowing,3,Seed infection
+Rice,Blast of rice,Germination,5,Leaf blast
+Rice,Blast of rice,Transplanting,7,Nursery infection
+Rice,Blast of rice,Vegetative,8,Node blast
+Rice,Blast of rice,Flowering,9,Neck blast
+Rice,Blast of rice,Fruiting,10,Complete yield loss
+Rice,Blast of rice,Maturity,7,Grain quality
+Rice,Blast of rice,Harvesting,5,Post-harvest risk
+Rice,Sheath blight,Pre Sowing,2,Soil-borne
+Rice,Sheath blight,Germination,4,Early infection
+Rice,Sheath blight,Transplanting,6,Water spread
+Rice,Sheath blight,Vegetative,8,Sheath infection
+Rice,Sheath blight,Flowering,9,Panicle emergence
+Rice,Sheath blight,Fruiting,8,Grain filling
+Rice,Sheath blight,Maturity,6,Yield reduction
+Rice,Sheath blight,Harvesting,4,Quality impact
+Rice,Brown Spot,Pre Sowing,4,Seed-borne
+Rice,Brown Spot,Germination,6,Seedling blight
+Rice,Brown Spot,Transplanting,5,Leaf spots
+Rice,Brown Spot,Vegetative,7,Defoliation
+Rice,Brown Spot,Flowering,8,Grain spotting
+Rice,Brown Spot,Fruiting,7,Yield loss
+Rice,Brown Spot,Maturity,5,Reduced severity
+Rice,Brown Spot,Harvesting,3,Market value
+Rice,Bacterial blight of Rice,Pre Sowing,5,Seed infection
+Rice,Bacterial blight of Rice,Germination,7,Seedling wilt
+Rice,Bacterial blight of Rice,Transplanting,8,Water spread
+Rice,Bacterial blight of Rice,Vegetative,9,Leaf blight
+Rice,Bacterial blight of Rice,Flowering,10,Panicle blight
+Rice,Bacterial blight of Rice,Fruiting,10,Grain loss
+Rice,Bacterial blight of Rice,Maturity,8,Yield reduction
+Rice,Bacterial blight of Rice,Harvesting,6,Quality issues
+Rice,Tungro virus,Pre Sowing,1,Vector dependent
+Rice,Tungro virus,Germination,3,Early infection
+Rice,Tungro virus,Transplanting,5,Moderate spread
+Rice,Tungro virus,Vegetative,7,Stunting
+Rice,Tungro virus,Flowering,9,Reduced panicles
+Rice,Tungro virus,Fruiting,8,Poor grain filling
+Rice,Tungro virus,Maturity,6,Yield loss
+Rice,Tungro virus,Harvesting,4,Quality only
+Mango-Dussehri,Anthracnose,Pre Sowing,2,Latent infection
+Mango-Dussehri,Anthracnose,Germination,0,Not applicable
+Mango-Dussehri,Anthracnose,Transplanting,3,Leaf spots
+Mango-Dussehri,Anthracnose,Vegetative,5,Twig blight
+Mango-Dussehri,Anthracnose,Flowering,8,Flower blight
+Mango-Dussehri,Anthracnose,Fruiting,9,Fruit rot
+Mango-Dussehri,Anthracnose,Maturity,7,Post-harvest rot
+Mango-Dussehri,Anthracnose,Harvesting,6,Market loss
+Mango-Dussehri,Powdery mildew,Pre Sowing,1,Spore carryover
+Mango-Dussehri,Powdery mildew,Germination,0,Not applicable
+Mango-Dussehri,Powdery mildew,Transplanting,2,Leaf infection
+Mango-Dussehri,Powdery mildew,Vegetative,4,Moderate impact
+Mango-Dussehri,Powdery mildew,Flowering,7,Flower infection
+Mango-Dussehri,Powdery mildew,Fruiting,6,Fruit coating
+Mango-Dussehri,Powdery mildew,Maturity,3,Minimal effect
+Mango-Dussehri,Powdery mildew,Harvesting,2,Appearance only
+Mango-Dussehri,Bacterial canker,Pre Sowing,3,Bark infection
+Mango-Dussehri,Bacterial canker,Germination,0,Not applicable
+Mango-Dussehri,Bacterial canker,Transplanting,5,Twig dieback
+Mango-Dussehri,Bacterial canker,Vegetative,7,Branch death
+Mango-Dussehri,Bacterial canker,Flowering,6,Flower drop
+Mango-Dussehri,Bacterial canker,Fruiting,8,Fruit lesions
+Mango-Dussehri,Bacterial canker,Maturity,6,Tree decline
+Mango-Dussehri,Bacterial canker,Harvesting,4,Quality impact
+Mango-Dussehri,Stem end rot,Pre Sowing,1,Latent infection
+Mango-Dussehri,Stem end rot,Germination,0,Not applicable
+Mango-Dussehri,Stem end rot,Transplanting,2,Minor impact
+Mango-Dussehri,Stem end rot,Vegetative,3,Twig infection
+Mango-Dussehri,Stem end rot,Flowering,4,Flower base
+Mango-Dussehri,Stem end rot,Fruiting,7,Fruit infection
+Mango-Dussehri,Stem end rot,Maturity,9,Post-harvest rot
+Mango-Dussehri,Stem end rot,Harvesting,8,Storage loss
+Mango-Dussehri,Malformation,Pre Sowing,2,Unknown cause
+Mango-Dussehri,Malformation,Germination,0,Not applicable
+Mango-Dussehri,Malformation,Transplanting,4,Vegetative form
+Mango-Dussehri,Malformation,Vegetative,6,Bunched growth
+Mango-Dussehri,Malformation,Flowering,8,Floral malformation
+Mango-Dussehri,Malformation,Fruiting,10,No fruit set
+Mango-Dussehri,Malformation,Maturity,3,Tree health
+Mango-Dussehri,Malformation,Harvesting,1,Cleanup needed
